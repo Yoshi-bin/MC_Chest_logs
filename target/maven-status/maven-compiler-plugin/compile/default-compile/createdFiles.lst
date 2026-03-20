@@ -1,0 +1,8 @@
+pl\mcchestlogs\managers\LogManager.class
+pl\mcchestlogs\listeners\ChestListener.class
+pl\mcchestlogs\managers\LogManager$1.class
+pl\mcchestlogs\MCChestLogs.class
+pl\mcchestlogs\listeners\ChestListener$1.class
+pl\mcchestlogs\commands\ChestLogsCommand.class
+pl\mcchestlogs\listeners\InspectListener.class
+pl\mcchestlogs\listeners\InspectListener$1.class

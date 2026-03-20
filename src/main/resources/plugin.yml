@@ -1,0 +1,20 @@
+name: MCChestLogs
+version: 1.0.0
+main: pl.mcchestlogs.MCChestLogs
+api-version: '1.21'
+description: Plugin for logging chest interactions
+authors: [ Author ]
+
+commands:
+  chestlogs:
+    description: Manage chest logs
+    usage: /chestlogs <reload|help>
+    permission: MCChestLogs.admin
+
+permissions:
+  MCChestLogs.admin:
+    description: Access to MCChestLogs admin commands
+    default: op
+  MCChestLogs.inspect:
+    description: Use the golden hoe to inspect containers
+    default: op

@@ -1,0 +1,58 @@
+# ==========================================
+#   MCChestLogs - Configuration
+# ==========================================
+
+# Log chest opens?
+log-open: true
+
+# Log chest closes?
+log-close: true
+
+# Log item interactions (take/put)?
+log-items: true
+
+# Container types to log
+log-types:
+  chest: true          # Chest (normal and trapped)
+  barrel: true         # Barrel
+  shulker-box: true    # Shulker Box
+  ender-chest: false   # Ender Chest (personal, rarely needed)
+
+# Date format for log file names (yyyy-MM-dd = 2025-03-19)
+date-format: "yyyy-MM-dd"
+
+# Date and time format for log entries
+datetime-format: "yyyy-MM-dd HH:mm:ss"
+
+# ==========================================
+#   Inspection tool (golden hoe)
+# ==========================================
+
+# Tool used to inspect containers (right-click = show logs in chat)
+# Possible values: GOLDEN_HOE, STICK, BLAZE_ROD etc. (Bukkit Material name)
+inspect-tool: GOLDEN_HOE
+
+# Permission required to use the inspection tool
+# Set to "" to allow everyone
+inspect-permission: "MCChestLogs.inspect"
+
+# How many log entries to show per page in chat
+inspect-page-size: 10
+
+# How many days back to search logs (0 = today only)
+inspect-days-back: 7
+
+# ==========================================
+#   Log retention
+# ==========================================
+# Automatically delete log files older than this many days (0 = disabled)
+log-retention-days: 7
+
+# ==========================================
+#   Trusted players
+# ==========================================
+# Players on this list have full access to the plugin (inspection + commands)
+# even without the MCChestLogs.admin / MCChestLogs.inspect permission
+# Case-insensitive (uppercase/lowercase does not matter)
+trusted-players:
+  - "KrakkuHeddo"
